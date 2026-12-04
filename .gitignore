@@ -1,19 +1,62 @@
-# Windows
+# ===== 系统 / 编辑器产生的垃圾文件 =====
 Thumbs.db
+ehthumbs.db
 Desktop.ini
 $RECYCLE.BIN/
-
-# Editors
-.vscode/
+.DS_Store
+._*
+*.lnk
+*~
+*.swp
+*.swo
 .idea/
+.vscode/
+*.code-workspace
 
-# Node
+# ===== 依赖与构建产物 =====
 node_modules/
+dist/
+build/
+out/
+target/
+bin/
+obj/
+.cache/
+*.tsbuildinfo
 
-# Python
+# ===== Python =====
 __pycache__/
-*.pyc
+*.py[cod]
+*.egg-info/
 .venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
 
-# Env / secrets
+# ===== 日志与临时文件 =====
+*.log
+logs/
+*.tmp
+*.temp
+*.bak
+*.orig
+*.rej
+*.part
+*.crdownload
+
+# ===== 环境变量 / 密钥（勿提交）=====
 .env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets.*
+credentials.*
+
+# ===== 本地归档（需要上传时删除对应行）=====
+*.zip
+*.7z
+*.rar
